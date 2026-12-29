@@ -1,0 +1,10 @@
+{
+  "backoff_decay": 32,
+  "busy_threshold": 4,
+  "failure_threshold": 2,
+  "lease": true,
+  "gradient": false,
+  "failure_release_probability": 0.5,
+  "max_backoff_level": 8,
+  "busy_evidence_max_age": 8
+}

@@ -1,0 +1,13 @@
+{
+  "epsilon": 0.002,
+  "learning_rate": 0.1,
+  "fixed_share": 0,
+  "ack_decay": 0.9999,
+  "prior_success": 1.0,
+  "prior_failure": 1.0,
+  "failure_cost": 1.0,
+  "sensing_cost": 0.01,
+  "switch_cost": 0.05,
+  "idle_cost": 0.02,
+  "use_control_variate": true
+}

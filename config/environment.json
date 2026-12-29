@@ -1,0 +1,18 @@
+{
+  "agents": 3,
+  "p_false_alarm": 0.05,
+  "p_missed_detection": 0.05,
+  "packet_bits": 100,
+  "slot_seconds": 0.0005,
+  "switch_cost": 0.05,
+  "sensing_cost": 0.01,
+  "idle_cost": 0.02,
+  "queue_weight": 0.01,
+  "traffic": "saturated",
+  "arrival_rate": 0.2,
+  "queue_capacity": 100,
+  "deadline_slots": 100,
+  "sensing_mode": "select_then_sense",
+  "tier": "A",
+  "allow_sense_only": true
+}
